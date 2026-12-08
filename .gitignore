@@ -1,0 +1,51 @@
+# Build output
+[Bb]in/
+[Oo]bj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Visual Studio Code
+.vscode/
+
+# JetBrains Rider
+.idea/
+
+# Build configurations
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+
+# Logs
+*.log
+
+# Environment variables
+.env
+.env.*
+!.env.example
+secrets.json
+
+# Local settings
+appsettings.Local.json
+appsettings.Development.json
+# Database files
+*.bak
+*.mdf
+*.ldf
+
+# Temporary files
+[Tt]emp/
+[Tt]mp/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# User-specific project settings
+*.csproj.user
