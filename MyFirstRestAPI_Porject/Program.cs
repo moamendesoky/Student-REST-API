@@ -1,4 +1,12 @@
+using StudentDataAccessLayer;
+
 var builder = WebApplication.CreateBuilder(args);
+
+var connectionString = builder.Configuration.GetConnectionString("DefaultConnection");
+if (!string.IsNullOrWhiteSpace(connectionString))
+{
+    StudentData.SetConnectionString(connectionString);
+}
 
 // Add services to the container.
 
